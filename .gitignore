@@ -6,3 +6,4 @@ target/
 .DS_Store
 *.docx
 starter.zip
+Claude outputs/
