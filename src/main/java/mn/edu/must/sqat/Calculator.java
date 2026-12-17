@@ -25,6 +25,10 @@ public final class Calculator {
     /**
      * Хоёр тооны бүхэл хуваалт.
      *
+     * <p>Java-гийн int хуваалтын дагуу үр дүн 0 руу таслагдана:
+     * divide(-7, 2) == -3 (-4 биш). Цорын ганц overflow тохиолдол
+     * divide(Integer.MIN_VALUE, -1) нь Integer.MIN_VALUE буцаана.</p>
+     *
      * @throws IllegalArgumentException b == 0 үед
      */
     public int divide(int a, int b) {

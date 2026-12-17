@@ -80,6 +80,14 @@ class CalculatorTest {
     @Test
     @DisplayName("divide: 0-д хуваахад IllegalArgumentException")
     void divideByZeroThrows() {
-        assertThrows(IllegalArgumentException.class, () -> calc.divide(5, 0));
+        IllegalArgumentException ex =
+                assertThrows(IllegalArgumentException.class, () -> calc.divide(5, 0));
+        assertEquals("0-д хуваах боломжгүй", ex.getMessage());
+    }
+
+    @Test
+    @DisplayName("divide: Integer.MIN_VALUE / -1 overflow -> MIN_VALUE")
+    void divideMinValueByMinusOneOverflows() {
+        assertEquals(Integer.MIN_VALUE, calc.divide(Integer.MIN_VALUE, -1));
     }
 }
