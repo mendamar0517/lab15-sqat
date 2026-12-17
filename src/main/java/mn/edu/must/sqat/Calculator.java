@@ -38,6 +38,11 @@ public final class Calculator {
         return a / b;
     }
 
+    /**
+     * a нь b-ийн хэдэн хувь болохыг буцаана.
+     *
+     * <p>b == 0 үед 0 буцаана (divide-ээс ялгаатай нь exception шидэхгүй).</p>
+     */
     public double percentOf(int a, int b) {
         if (b == 0) {
             return 0;
